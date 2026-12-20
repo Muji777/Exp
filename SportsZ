@@ -4,9 +4,9 @@
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=63a084a354d126bcd099c9eabf0cbb93:bd2b00bce574c33af46d0538937b3ac3
+#KODIPROP:inputstream.adaptive.license_key=a34f9ab7a5563fec950689caf656670d:c76e93190eae7b1d2a12343085895303
 #KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/lhr-.../v1/0e442a73dc9841158975a938f8b31087/cenc.mpd
+https://simplitv-live.mdn.ors.at/live/eds/sky_sport_austria_1_hd/dash/sky_sport_austria_1_hd.mpd
 
 #EXTINF:-1,Sky Sports Germany
 #KODIPROP:inputstream.adaptive.license_type=clearkey
