@@ -1,22 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1,Ziggo Sport 1 NL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-https://bpm.tv.delta.nl/dash-cenc/combined/3030/mobile.mpd
-
-Ziggo Sport 2 NL
-https://bpm.tv.delta.nl/dash-cenc/combined/3031/mobile.mpd
-986ec1c35222864d1c158c838eb2d298:c298b034864e98bc1a6dbc0883ef4900
-
-Ziggo Sport 3 NL
-https://bpm.tv.delta.nl/dash-cenc/combined/3032/mobile.mpd
-ef83a0f28c6322e5c3a817a136fc699a:dcab813c77743720a9b307dda482aee4
-
-Ziggo Sport 4 NL
-https://bpm.tv.delta.nl/dash-cenc/combined/3033/mobile.mpd
-eb802e36dacd26298eec1f802458aa1b:cb043b989ea357a5d91786f776bca247
-
 #EXTINF:-1,Sky Sports Germany
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
