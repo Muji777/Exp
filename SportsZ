@@ -1,11 +1,10 @@
 #EXTM3U
 
-#EXTINF:-1,TringSport 1
-https://tringcutv1.akamaized.net/dash/CH_Sport1_BL/playlist.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 0e5905e42d8546fb80754e4141d6834f:cabec9d6320c1842211cf318c20dee4b
 33601f63dcfa423c8bf963dbf8e6c0a5:02e51d3fa436c5a06f5f37f08f98c769
+https://tringcutv1.akamaized.net/dash/CH_Sport1_BL/playlist.mpd
 
 #EXTINF:-1,TringSport 2
 https://tringcutv1.akamaized.net/dash/CH_Sport2_BL/playlist.mpd
