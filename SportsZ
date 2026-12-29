@@ -2,6 +2,8 @@
 
 Ziggo Sport 1 NL
 https://bpm.tv.delta.nl/dash-cenc/combined/3030/mobile.mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 d6c4afea5a185e63d07fa8ae34fd4d6d:f8bf66fd4f26396ecf2d0a0e2be8bbe4
 
 Ziggo Sport 2 NL
