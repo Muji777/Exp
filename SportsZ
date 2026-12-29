@@ -1,6 +1,6 @@
 #EXTM3U
 
-Ziggo Sport 1 NL
+#EXTINF:-1,Ziggo Sport 1 NL
 https://bpm.tv.delta.nl/dash-cenc/combined/3030/mobile.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
