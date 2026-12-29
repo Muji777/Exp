@@ -1,12 +1,40 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="" tvg-logo="" group-title="",Rugbypass
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a34f9ab7a5563fec950689caf656670d:c76e93190eae7b1d2a12343085895303
-#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://simplitv-live.mdn.ors.at/live/eds/sky_sport_austria_1_hd/dash/sky_sport_austria_1_hd.mpd
+
+#EXTINF:-1,TringSport 1
+https://tringcutv1.akamaized.net/dash/CH_Sport1_BL/playlist.mpd
+0e5905e42d8546fb80754e4141d6834f:cabec9d6320c1842211cf318c20dee4b
+33601f63dcfa423c8bf963dbf8e6c0a5:02e51d3fa436c5a06f5f37f08f98c769
+
+#EXTINF:-1,TringSport 2
+https://tringcutv1.akamaized.net/dash/CH_Sport2_BL/playlist.mpd
+3e7ed67e0bbc4ba9a97f07df1d80418c:4b6818e46decccc1663de236d07d8ca0
+2b3df354bd264630ba00f97f3c1bc5a4:a123cb06d7e99e8162a908ff4a3b6c12
+
+#EXTINF:-1,TringSport 3
+https://tringcutv1.akamaized.net/dash/CH_Sport3_BL/playlist.mpd
+708c7c1b4646470baea857f81e34acc3:7b44ecd604407171abbfd95ddc8d42b6
+46dd41cd172e4de1a40792374426a844:64c17d1d9ca74f4e23fac09db560bfb3
+
+#EXTINF:-1,TringSport 4
+https://tringcutv1.akamaized.net/dash/CH_Sport4_BL/playlist.mpd
+59786c3b128c49d1a5ad3a057fe6a2e2:7c082332307323bf9687dce2d9e3ec6c
+0b3d326b27184c0b8a276e443c9322eb:c3bc07bd0f9968b315824813741e15b3
+
+#EXTINF:-1,TringSport 5
+https://tringcutv1.akamaized.net/dash/CH_Sport5_BL/playlist.mpd
+e15eeb420c174539acce1aa8479517ae:b1aa251ba6602c8baa9b2b1d21a14a65
+b404d56b097c4429b344fed449786a63:eca77764ef5370588c76c5408a5e2cf6
+
+#EXTINF:-1,TringSport 6
+https://tringcutv1.akamaized.net/dash/CH_Sport6_BL/playlist.mpd
+627d582482464d139381a3ffe8761061:198057a79e0bf28bec66720826d044cf
+b17564f7f04c47ffa8f6c488a024d14b:1839a00c64fcb8688c992657e9049856
+
+#EXTINF:-1,TringSport 7
+https://tringcutv1.akamaized.net/dash/CH_Sport7_BL/playlist.mpd
+74c425ca1d684d599f22d45479268242:ce6c3bf3bdeb2b9e219798979775f9d2
+fd99898f7b8247e89ae0ebce612bbd7f:39df277c1401cbe6a4d6aa870ac01b10
 
 #EXTINF:-1,Sky Sports Germany
 #KODIPROP:inputstream.adaptive.license_type=clearkey
